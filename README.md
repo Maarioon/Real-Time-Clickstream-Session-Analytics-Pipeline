@@ -1,6 +1,6 @@
 # Real-Time Clickstream & Session Analytics Pipeline
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Dedupe out-of-order click events, sessionize on a 30-minute inactivity gap and compute funnel conversion, with late-arriving events handled cleanly.
 
